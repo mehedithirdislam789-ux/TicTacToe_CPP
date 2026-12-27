@@ -1,0 +1,200 @@
+QWidget {
+    background-color: #101114;
+    color: #E7E8EB;
+    font-family: "Segoe UI";
+    font-size: 13px;
+}
+
+QMainWindow {
+    background-color: #101114;
+}
+
+QFrame#panel {
+    background-color: #1A1C20;
+    border: 1px solid #303238;
+    border-radius: 16px;
+}
+
+QFrame#panel QWidget {
+    background-color: transparent;
+}
+
+QLabel {
+    background-color: transparent;
+}
+
+QLabel#appTitle {
+    color: #F4F5F7;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+QLabel#subtitle {
+    color: #92959D;
+    font-size: 12px;
+}
+
+QLabel#edition {
+    color: #A7ABB3;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 9px 14px;
+    border: 1px solid #383B42;
+    border-radius: 8px;
+}
+
+QLabel#sectionTitle {
+    color: #C6C9D0;
+    font-size: 11px;
+    font-weight: 700;
+    padding-bottom: 5px;
+}
+
+QLabel#statusLabel {
+    color: #F0F1F3;
+    font-size: 22px;
+    font-weight: 600;
+    padding: 12px;
+}
+
+QLabel#scoreValue {
+    color: #F5F6F8;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+QLabel#footer {
+    color: #71757D;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+QPushButton {
+    background-color: #292C32;
+    color: #E8E9EC;
+    border: 1px solid #41444C;
+    border-radius: 8px;
+    padding: 11px 16px;
+    font-weight: 600;
+    min-height: 20px;
+}
+
+QPushButton:hover {
+    background-color: #363A42;
+    border-color: #777D88;
+}
+
+QPushButton:pressed {
+    background-color: #202228;
+}
+
+QPushButton:focus {
+    border-color: #D2D5DC;
+}
+
+QPushButton:disabled {
+    color: #71757D;
+}
+
+QPushButton#primaryButton {
+    background-color: #C9CDD5;
+    color: #17191D;
+    border: 1px solid #E1E3E8;
+}
+
+QPushButton#primaryButton:hover {
+    background-color: #E0E3E9;
+}
+
+QPushButton#primaryButton:pressed {
+    background-color: #A8ADB7;
+}
+
+QPushButton#gameCell {
+    background-color: #23262C;
+    border: 1px solid #393D45;
+    border-radius: 14px;
+    font-size: 58px;
+    font-weight: 600;
+    padding: 0px;
+}
+
+QPushButton#gameCell:hover {
+    background-color: #30343C;
+    border-color: #8C929E;
+}
+
+QPushButton#gameCell:disabled {
+    background-color: #23262C;
+    border-color: #393D45;
+}
+
+QPushButton#gameCell[mark="X"] {
+    color: #F1F3F7;
+}
+
+QPushButton#gameCell[mark="O"] {
+    color: #A4ABB7;
+}
+
+QPushButton#gameCell[winning="true"] {
+    background-color: #3D424C;
+    border: 2px solid #D4D8E0;
+    color: #FFFFFF;
+}
+
+QComboBox {
+    background-color: #24272D;
+    color: #E5E7EB;
+    border: 1px solid #3B3E46;
+    border-radius: 8px;
+    padding: 10px 12px;
+    min-height: 20px;
+}
+
+QComboBox:hover {
+    border-color: #8B909A;
+}
+
+QComboBox:disabled {
+    background-color: #1D1F23;
+    color: #656973;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 26px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #25282E;
+    color: #E5E7EB;
+    border: 1px solid #484C55;
+    selection-background-color: #444A54;
+    selection-color: #FFFFFF;
+    outline: none;
+}
+
+QToolTip {
+    background-color: #30343B;
+    color: #FFFFFF;
+    border: 1px solid #555B66;
+    padding: 6px;
+}
+/* Ensure readable action button text */
+QPushButton {
+    color: #F2F3F4;
+}
+
+QPushButton:hover {
+    color: #FFFFFF;
+}
+
+QPushButton:pressed {
+    color: #FFFFFF;
+}
+
+QPushButton:disabled {
+    color: #777B82;
+}
